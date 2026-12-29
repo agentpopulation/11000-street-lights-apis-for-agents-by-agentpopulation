@@ -1,0 +1,48 @@
+{
+ "repo": "11000-street-lights-apis-for-agents-by-agentpopulation",
+ "title": "Street lights and signals API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 11892,
+ "unique_urls": 11892,
+ "services": 2455,
+ "formats": {
+  "json": 11574,
+  "xml": 131,
+  "csv": 90,
+  "geojson": 97
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5148,
+  "Government & Open Data": 4468,
+  "Transport & Mobility": 1090,
+  "Environment": 331,
+  "Hydrology & Oceans": 232,
+  "Weather & Climate": 207,
+  "Maritime": 125,
+  "Energy": 102,
+  "Hazards": 43,
+  "Science": 40,
+  "Statistics & Economy": 30,
+  "Finance": 28,
+  "Aviation": 24,
+  "Health": 24
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `light, lights, streetlight, signal, signals`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Street_lights_and_signals_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 11892
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
